@@ -1,4 +1,4 @@
-## Elasticsearch
+## Install Elasticsearch
 
 Note: you can access read-only preview T-Ragx Elasticsearch services at `https://t-ragx-fossil.rayliu.ca` and `https://t-ragx-fossil2.rayliu.ca`
 (But you will need a personal Elasticsearch service to add your in-task memories)
