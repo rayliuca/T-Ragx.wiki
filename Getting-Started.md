@@ -23,22 +23,7 @@ bin/elasticsearch-plugin install analysis-kuromoji
 bin/elasticsearch-plugin install analysis-smartcn
 ```
 
-5. Add the S3 keys
-
-   (The snapshot is stored on IDrive e2 which is apparently not compatible with S3 enough for read-only Elastic S3 repo
-   to work)
-
-   This read-only key will help you connect to the snapshot
-
-```bash
-bin/elasticsearch-keystore add s3.client.default.access_key
-CG4KwcrNPefWdJcsBIUp
-
-bin/elasticsearch-keystore add s3.client.default.secret_key
-Cau5uITwZ7Ke9YHKvWE9cXuTy5chdapBLhqVaI3C
-```
-
-6. Add the snapshot
+5. Add the snapshot
 
 ```bash
 curl -X PUT "http://localhost:9200/_snapshot/public_t_ragx_translation_memory" -H "Content-Type: application/json" -d "{\"type\":\"s3\",\"settings\":{\"bucket\":\"t-ragx-public\",\"base_path\":\"elastic\",\"endpoint\":\"s3.us-west-004.backblazeb2.com\"}}"
