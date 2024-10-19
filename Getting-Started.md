@@ -41,7 +41,7 @@ Cau5uITwZ7Ke9YHKvWE9cXuTy5chdapBLhqVaI3C
 6. Add the snapshot
 
 ```bash
-curl -X PUT "http://localhost:9200/_snapshot/public_t_ragx_translation_memory" -H "Content-Type: application/json" -d "{\"type\":\"s3\",\"settings\":{\"bucket\":\"t-ragx-public\",\"base_path\":\"elastic\",\"endpoint\":\"o3t0.or.idrivee2-37.com\"}}"
+curl -X PUT "http://localhost:9200/_snapshot/public_t_ragx_translation_memory" -H "Content-Type: application/json" -d "{\"type\":\"s3\",\"settings\":{\"bucket\":\"t-ragx-public\",\"base_path\":\"elastic\",\"endpoint\":\"s3.us-west-004.backblazeb2.com\"}}"
 ```
 
 Note: this is the JSON body:
@@ -52,7 +52,7 @@ Note: this is the JSON body:
   "settings": {
     "bucket": "t-ragx-public",
     "base_path": "elastic",
-    "endpoint": "o3t0.or.idrivee2-37.com"
+    "endpoint": "s3.us-west-004.backblazeb2.com"
   }
 }
 ```
